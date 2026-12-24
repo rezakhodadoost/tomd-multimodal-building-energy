@@ -1,2 +1,36 @@
-# tomd-multimodal-building-energy
-TOM.D research workspace: urban building energy, microclimate and remote sensing.
+# TOM.D — Multimodal Building Energy Prediction
+
+Private research workspace for a separate study of monthly building energy consumption in New York City using microclimate and remote-sensing data. **Initialization only: no data cleaning, training, model results, or energy savings have been produced.** This is not the earlier BDG2 hourly electricity project.
+
+## Research question
+Do building-local thermal and microclimate observations add predictive value beyond building attributes and conventional weather summaries, particularly for unseen buildings and future months?
+
+## Source
+Thomas Dougherty, TOM.D dataset v1.0, Stanford University, Zenodo (2023), [DOI 10.5281/zenodo.7897689](https://doi.org/10.5281/zenodo.7897689), CC BY 4.0. [Associated article](https://doi.org/10.1016/j.adapen.2023.100138). The source describes building footprints, monthly energy consumption, thermal infrared and NOAA/ERA5 microclimate data. Exact archive contents, units, years, and data coverage require inspection before experimentation.
+
+## Get the original data
+The official single ZIP is approximately 17.2 GB; GitHub normal file storage rejects files over 100 MiB. No paid Git LFS enabled. Raw data is stored locally inside this checkout, not committed. Ensure at least 20 GB free for the archive alone and additional disk space before extraction.
+
+Windows PowerShell (Python 3.11+ and curl.exe available):
+```powershell
+git clone https://github.com/rezakhodadoost/tomd-multimodal-building-energy.git
+cd tomd-multimodal-building-energy
+py -3.11 scripts/download_data.py
+```
+Other platforms: `python3 scripts/download_data.py`.
+
+The download script resumes compatible partial transfers, verifies the published MD5, and saves the exact original ZIP to `data/raw/tomd_apen.zip`. If already downloaded manually from [Zenodo](https://zenodo.org/records/7897689), put the ZIP in `data/raw/` and run the same command to verify it. Use `--verify-only` for offline verification. Do not extract data until there is adequate space; no automatic extraction occurs.
+
+Current status: original download could not be completed from the assistant's cloud environment (HTTP 403 on 2026-12-24); the published archive checksum is recorded, but no archive has been verified or uploaded. See [data manifest](data/manifest.json).
+
+## Structure
+- `data/`: original archive (local), manifest, intermediate and processed data
+- `scripts/`: acquisition and integrity check
+- `notebooks/`: future exploratory notebooks
+- `src/data/`, `src/features/`, `src/models/`, `src/evaluation/`: reserved for future implementation
+- `configs/`: experiment definitions to be finalized after the data audit
+- `reports/figures/`, `reports/tables/`: only genuine output from future runs
+- `docs/research-plan.md`: proposed methodology and safeguards
+- `tests/`: downloader integrity tests
+
+No independent heating or cooling load labels are established by monthly whole-building electricity/gas data. Such prediction requires validated end-use labels or independently checked building-energy simulation. Optimization requires a separate validated intervention or simulation, not just predictive accuracy.

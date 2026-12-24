@@ -1,0 +1,21 @@
+# Downloaded source and derived artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.part
+*.zip
+*.tif
+*.tiff
+*.parquet
+*.pkl
+*.pt
+*.ckpt
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
