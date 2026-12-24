@@ -1,0 +1,19 @@
+{
+  "dataset": "TOM.D: Taking Advantage of Microclimate Data for Urban Building Energy Modeling",
+  "creator": "Thomas Dougherty",
+  "version": "1.0",
+  "publication_year": 2023,
+  "doi": "10.5281/zenodo.7897689",
+  "record_url": "https://zenodo.org/records/7897689",
+  "article_doi": "10.1016/j.adapen.2023.100138",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "filename": "tomd_apen.zip",
+      "url": "https://zenodo.org/records/7897689/files/tomd_apen.zip?download=1",
+      "published_size": "17.2 GB",
+      "md5": "a16f57043da084b2823f0c1d2d9ff04e",
+      "relative_path": "data/raw/tomd_apen.zip"
+    }
+  ]
+}

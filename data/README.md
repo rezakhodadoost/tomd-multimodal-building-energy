@@ -1,0 +1,2 @@
+# Data layout
+The source remains unmodified in `raw/` and is not versioned as a binary file. The manifest pins the exact official archive by published checksum. Before extracting, verify the checksum and inspect the ZIP listing; extract only needed files, never untrusted path entries. Use `interim/` for staged joins and `processed/` for final reproducible datasets. Document provenance, licenses, data dictionary, units, missingness and validation in a future data audit. Do not assume image chips or measured heating/cooling labels exist.
