@@ -18,3 +18,5 @@ For electricity:
 py -3.11 scripts/select_models.py --target electricity_mwh --output reports/model_selection/electricity_v1
 ```
 Output is only generated after all candidates finish: validation_metrics.csv, model_comparison.png and run_metadata.json (data provenance, audit, predictor list, parameters, package versions). Existing folders are never overwritten. There are no real model comparison numbers yet; synthetic fixtures in tests verify implementation only. No raw energy rows or trained model binaries are published.
+
+An optional lightweight input route is documented in [lite-data.md](lite-data.md). The selector accepts `--lite-dir data/processed/pilot_lite` in place of the complete archive and records the applicable integrity level (full archive checksum vs. remote member CRC32). Real data remain pending.

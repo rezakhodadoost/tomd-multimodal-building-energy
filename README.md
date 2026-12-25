@@ -37,3 +37,6 @@ No independent heating or cooling load labels are established by monthly whole-b
 
 ## Initial model selection
 The executable first-stage comparison is documented in [docs/model-selection.md](docs/model-selection.md). It uses the official author's separate pre-2020 training and validation tables if they exist in the verified ZIP. Five candidate regression algorithms plus a baseline are available; the independent test set is not opened. **No real metric or winner is available until the original data is obtained and the run succeeds.** See [result status](reports/model_selection/README.md).
+
+## Low-bandwidth pilot (optional)
+If Zenodo supports byte-range requests on your connection, the lightweight workflow can inspect the official ZIP and selectively retrieve its author train/validation tables. See [docs/lite-data.md](docs/lite-data.md). It preserves all rows in a column projection, logs integrity and sizes and adds a bounded download path. The live cloud range probe returned HTTP 403, so no real subset has been generated or committed.
