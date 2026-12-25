@@ -1,0 +1,21 @@
+report_year,property_id,parent_property_id,nyc_borough_block_and_lot,nyc_building_identification,primary_property_type_self,year_built,number_of_buildings,property_gfa_self_reported,borough,latitude,longitude,estimated_data_flag,estimated_data_flag_natural
+2023,6664906,Not Applicable: Standalone Property,3052370038,3121216,Multifamily Housing,1931,1,27820,BROOKLYN,40.634857,-73.962259,No,No
+2023,6664908,Not Applicable: Standalone Property,1008190014,1015410,Retail Store,1920,1,29532,MANHATTAN,40.739098,-73.993227,No,Not Available
+2023,6664909,Not Applicable: Standalone Property,1010557501,1070034,Multifamily Housing,1986,1,30700,MANHATTAN,40.761191,-73.993185,No,No
+2023,6664910,Not Applicable: Standalone Property,1004750056,1007082,Multifamily Housing,1910,1,33029,MANHATTAN,40.721768,-74.002096,No,Yes
+2023,6664912,Not Applicable: Standalone Property,1006980044,1012395,Manufacturing/Industrial Plant,1934,1,42800,MANHATTAN,40.750602,-74.003288,No,Yes
+2023,6664913,Not Applicable: Standalone Property,4019860001,4048852,Multifamily Housing,1935,1,37963,QUEENS,40.74861,-73.860534,Yes,Not Available
+2023,6664914,Not Applicable: Standalone Property,1004740012,1007037,Retail Store,1900,1,34886,MANHATTAN,40.722232,-74.000776,No,Yes
+2023,6664916,Not Applicable: Standalone Property,1020480016,1060906,Multifamily Housing,1920,1,52976,MANHATTAN,40.819748,-73.946774,Yes,Yes
+2023,6664917,Not Applicable: Standalone Property,3021470021,3059680,Multifamily Housing,1915,1,31394,BROOKLYN,40.708598,-73.963191,No,Yes
+2023,6664918,Not Applicable: Standalone Property,3021390014,3059628,Multifamily Housing,1917,1,27739,BROOKLYN,40.70924,-73.96151,No,Not Available
+2023,6664919,Not Applicable: Standalone Property,1022390017,1064964,Multifamily Housing,1930,1,40350,MANHATTAN,40.868268,-73.924554,Yes,Yes
+2023,6664920,Not Applicable: Standalone Property,2037920042,2025817,Multifamily Housing,1928,1,48760,BRONX,40.831017,-73.857731,No,No
+2023,6664921,Not Applicable: Standalone Property,2032660090,2016127,Multifamily Housing,1915,1,32956,BRONX,40.877233,-73.90365,No,Yes
+2023,6664922,Not Applicable: Standalone Property,1020540075,1061187,Multifamily Housing,1920,1,34497,MANHATTAN,40.829646,-73.940663,No,Yes
+2023,6664923,Not Applicable: Standalone Property,1022390013,1064963,Multifamily Housing,1930,1,37268,MANHATTAN,40.868178,-73.924792,No,Yes
+2023,6664924,Not Applicable: Standalone Property,2033290040,2017838,Multifamily Housing,1926,1,44892,BRONX,40.884184,-73.878979,No,Yes
+2023,6664925,Not Applicable: Standalone Property,2037920037,2025816,Multifamily Housing,1927,1,46545,BRONX,40.830992,-73.857915,Yes,Yes
+2023,6664926,Not Applicable: Standalone Property,4012920012,4030014,Retail Store,1928,1,37000,QUEENS,40.749418,-73.884262,Yes,Not Available
+2023,6664927,Not Applicable: Standalone Property,2022930008,2000528,Office,1939,1,27392,BRONX,40.816004,-73.917518,Yes,Yes
+2023,6664928,Not Applicable: Standalone Property,3075760021,3206438,Office,1930,1,27820,BROOKLYN,40.629998,-73.947394,Yes,Not Available
