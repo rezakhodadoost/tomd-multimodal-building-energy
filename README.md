@@ -34,3 +34,6 @@ Current status: original download could not be completed from the assistant's cl
 - `tests/`: downloader integrity tests
 
 No independent heating or cooling load labels are established by monthly whole-building electricity/gas data. Such prediction requires validated end-use labels or independently checked building-energy simulation. Optimization requires a separate validated intervention or simulation, not just predictive accuracy.
+
+## Initial model selection
+The executable first-stage comparison is documented in [docs/model-selection.md](docs/model-selection.md). It uses the official author's separate pre-2020 training and validation tables if they exist in the verified ZIP. Five candidate regression algorithms plus a baseline are available; the independent test set is not opened. **No real metric or winner is available until the original data is obtained and the run succeeds.** See [result status](reports/model_selection/README.md).
