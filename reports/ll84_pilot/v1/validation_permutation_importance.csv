@@ -1,0 +1,37 @@
+target,scenario,model,feature,increase_mae_mwh,std_mwh
+gas,property_holdout,Random forest,log_area,20.493332,0.1012011
+gas,property_holdout,Random forest,area_m2,20.435858,0.11769633
+gas,property_holdout,Random forest,age_years,4.5617179,0.25659958
+gas,property_holdout,Random forest,latitude,4.4902348,0.24957516
+gas,property_holdout,Random forest,longitude,2.2425261,0.2725612
+gas,property_holdout,Random forest,month_sin,2.8260755,0.084709151
+gas,property_holdout,Random forest,month_cos,24.401361,0.74307325
+gas,property_holdout,Random forest,building_type,10.060898,0.20255864
+gas,property_holdout,Random forest,borough,2.0975123,0.28259507
+gas,spatial_block_holdout,XGBoost,log_area,25.198862,0.5006926
+gas,spatial_block_holdout,XGBoost,area_m2,0,0
+gas,spatial_block_holdout,XGBoost,age_years,3.6599659,0.51869333
+gas,spatial_block_holdout,XGBoost,latitude,3.4895439,0.38758695
+gas,spatial_block_holdout,XGBoost,longitude,0.64808948,0.17102218
+gas,spatial_block_holdout,XGBoost,month_sin,2.0963976,0.060005322
+gas,spatial_block_holdout,XGBoost,month_cos,20.169912,0.34738585
+gas,spatial_block_holdout,XGBoost,building_type,6.4295412,0.45504272
+gas,spatial_block_holdout,XGBoost,borough,2.2287266,0.23996519
+grid_electricity,property_holdout,LightGBM,log_area,18.398631,0.1599888
+grid_electricity,property_holdout,LightGBM,area_m2,12.229084,0.34496951
+grid_electricity,property_holdout,LightGBM,age_years,5.406934,0.16284944
+grid_electricity,property_holdout,LightGBM,latitude,1.2116508,0.098058887
+grid_electricity,property_holdout,LightGBM,longitude,2.2700239,0.13678222
+grid_electricity,property_holdout,LightGBM,month_sin,0.15946596,0.018996997
+grid_electricity,property_holdout,LightGBM,month_cos,1.4699569,0.095525158
+grid_electricity,property_holdout,LightGBM,building_type,9.3469751,0.1895806
+grid_electricity,property_holdout,LightGBM,borough,1.6900174,0.079355334
+grid_electricity,spatial_block_holdout,LightGBM,log_area,50.075034,0.89765529
+grid_electricity,spatial_block_holdout,LightGBM,area_m2,3.8338812,0.056144174
+grid_electricity,spatial_block_holdout,LightGBM,age_years,3.9758342,0.23046046
+grid_electricity,spatial_block_holdout,LightGBM,latitude,0.84006227,0.092283088
+grid_electricity,spatial_block_holdout,LightGBM,longitude,6.1275452,0.13374258
+grid_electricity,spatial_block_holdout,LightGBM,month_sin,0.23131751,0.046802211
+grid_electricity,spatial_block_holdout,LightGBM,month_cos,1.8418245,0.11757225
+grid_electricity,spatial_block_holdout,LightGBM,building_type,8.3113026,0.18277834
+grid_electricity,spatial_block_holdout,LightGBM,borough,4.0859569,0.084236672

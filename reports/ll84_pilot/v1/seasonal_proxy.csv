@@ -1,0 +1,3 @@
+target,complete_properties,median_winter_monthly_mwh,median_summer_monthly_mwh,median_winter_minus_summer_mwh,fraction_winter_gt_summer
+gas,7020,92.771652,14.795205,71.923558,0.94444444
+grid_electricity,8268,19.687362,26.540795,-6.8974618,0.14997581

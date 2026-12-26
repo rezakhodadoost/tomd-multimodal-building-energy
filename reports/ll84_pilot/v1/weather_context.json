@@ -1,0 +1,24 @@
+{
+  "station": "NOAA GHCND USW00094728 Central Park",
+  "daily_sha256": "0f113bbc803d563a71c1d323693f2215b62e5e26a3a8ab90faca28c3d7336a3a",
+  "source": "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND%3AUSW00094728/detail",
+  "base_c": 18.333333333333332,
+  "daily_mean": "(TMAX+TMIN)/2, not NOAA official daily mean",
+  "stats": {
+    "gas": {
+      "complete_properties": 7020,
+      "months": 12,
+      "driver": "hdd_c_days",
+      "pearson_across_12_months": 0.9849909821356037,
+      "spearman_across_12_months": 0.9772344233319931
+    },
+    "grid_electricity": {
+      "complete_properties": 8268,
+      "months": 12,
+      "driver": "cdd_c_days",
+      "pearson_across_12_months": 0.9660151327515769,
+      "spearman_across_12_months": 0.6308489919164725
+    }
+  },
+  "interpretation": "Descriptive association across one calendar year and one shared station; not measured heating/cooling, not building-local microclimate, no causal or forecasting inference. Weather is not used in the model selection fit."
+}

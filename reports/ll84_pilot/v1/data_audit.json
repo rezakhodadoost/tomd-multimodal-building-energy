@@ -1,0 +1,45 @@
+{
+  "monthly_input_rows": 404208,
+  "annual_input_rows": 33684,
+  "monthly_duplicates": {
+    "exact_duplicate_rows_removed": 3254,
+    "conflicting_rows_removed": 8408,
+    "conflicting_keys_removed": 4198
+  },
+  "annual_duplicates": {
+    "exact_duplicate_rows_removed": 438,
+    "conflicting_rows_removed": 368,
+    "conflicting_keys_removed": 184
+  },
+  "annual_unique_unambiguous": 32878,
+  "non_standalone_or_campus_parent_removed": 4898,
+  "not_one_building_removed": 1018,
+  "invalid_or_multiple_bin_bbl_removed": 10452,
+  "duplicate_physical_bin_removed": 1784,
+  "ambiguous_multiple_properties_on_lot_removed": 39,
+  "nonpositive_or_missing_area_removed": 1,
+  "missing_or_outside_nyc_bbox_removed": 395,
+  "eligible_properties": 14291,
+  "eligible_blocks": 221,
+  "joined_property_months": 170321,
+  "nonmissing_other_energy": {
+    "electricity_use_onsite_renewables_kbtu_": 0,
+    "district_steam_use_kbtu_": 0
+  },
+  "gas": {
+    "valid_nonnegative_before_flag": 133517,
+    "excluded_missing_or_negative": 36804,
+    "excluded_estimated_or_unknown_flag": 49132,
+    "included_rows": 84385,
+    "included_properties": 7045,
+    "included_zero_rows": 3723
+  },
+  "grid_electricity": {
+    "valid_nonnegative_before_flag": 147277,
+    "excluded_missing_or_negative": 23044,
+    "excluded_estimated_or_unknown_flag": 47958,
+    "included_rows": 99319,
+    "included_properties": 8283,
+    "included_zero_rows": 422
+  }
+}

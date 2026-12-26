@@ -1,6 +1,6 @@
 # TOM.D — Multimodal Building Energy Prediction
 
-Private research workspace for a separate study of monthly building energy consumption in New York City using microclimate and remote-sensing data. **Initialization only: no data cleaning, training, model results, or energy savings have been produced.** This is not the earlier BDG2 hourly electricity project.
+Private research workspace for a separate study of monthly building energy consumption in New York City using microclimate and remote-sensing data. **Official TOM.D data remain unavailable in this workspace. A distinct NYC LL84 2023 alternative pilot has now been run with real reported energy and observed reference-station weather.** This is not the earlier BDG2 hourly electricity project.
 
 ## Research question
 Do building-local thermal and microclimate observations add predictive value beyond building attributes and conventional weather summaries, particularly for unseen buildings and future months?
@@ -27,9 +27,9 @@ Current status: original download could not be completed from the assistant's cl
 - `data/`: original archive (local), manifest, intermediate and processed data
 - `scripts/`: acquisition and integrity check
 - `notebooks/`: future exploratory notebooks
-- `src/data/`, `src/features/`, `src/models/`, `src/evaluation/`: reserved for future implementation
+- `src/data/`, `src/features/`, `src/models/`, `src/evaluation/`: official TOM.D scaffolding and separately named LL84 pilot modules
 - `configs/`: experiment definitions to be finalized after the data audit
-- `reports/figures/`, `reports/tables/`: only genuine output from future runs
+- `reports/figures/`, `reports/tables/`: reserved for official TOM.D; LL84 results are in `reports/ll84_pilot/v1/`
 - `docs/research-plan.md`: proposed methodology and safeguards
 - `tests/`: downloader integrity tests
 
@@ -40,3 +40,19 @@ The executable first-stage comparison is documented in [docs/model-selection.md]
 
 ## Low-bandwidth pilot (optional)
 If Zenodo supports byte-range requests on your connection, the lightweight workflow can inspect the official ZIP and selectively retrieve its author train/validation tables. See [docs/lite-data.md](docs/lite-data.md). It preserves all rows in a column projection, logs integrity and sizes and adds a bounded download path. The live cloud range probe returned HTTP 403, so no real subset has been generated or committed.
+
+## Executed alternative pilot — NYC LL84, 2023
+
+[Read the results and methodology](reports/ll84_pilot/v1/README.md).
+The source snapshot is the independently sourced 4.9 MiB NYC Open Data archive in
+`data/nyc_ll84_2023/`, not an extraction from TOM.D. After conservative quality
+filtering the experiments used 84,385 gas property-months and 99,319 grid
+electricity property-months. Seven candidates were compared in each of four
+target/split scenarios. A locked validation winner was evaluated on independently
+held-out properties or spatial blocks. Observed NOAA 2023 Central Park weather
+was then used for a descriptive seasonal analysis and a **validation-only**
+weather-augmentation comparison; it is not rooftop thermal imagery.
+
+All numerical tables, figures, data audit, split definitions and reproducible
+scripts are in the repository. No measured heating/cooling end-use labels or
+validated physical optimization results are claimed.

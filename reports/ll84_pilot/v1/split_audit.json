@@ -1,0 +1,70 @@
+{
+  "gas / property_holdout": {
+    "train": {
+      "rows": 58607,
+      "properties": 4893,
+      "split_groups": 4893
+    },
+    "validation": {
+      "rows": 12895,
+      "properties": 1076,
+      "split_groups": 1076
+    },
+    "test": {
+      "rows": 12883,
+      "properties": 1076,
+      "split_groups": 1076
+    }
+  },
+  "gas / spatial_block_holdout": {
+    "train": {
+      "rows": 54717,
+      "properties": 4569,
+      "split_groups": 151
+    },
+    "validation": {
+      "rows": 18975,
+      "properties": 1582,
+      "split_groups": 32
+    },
+    "test": {
+      "rows": 10693,
+      "properties": 894,
+      "split_groups": 32
+    }
+  },
+  "grid_electricity / property_holdout": {
+    "train": {
+      "rows": 69030,
+      "properties": 5758,
+      "split_groups": 5758
+    },
+    "validation": {
+      "rows": 15179,
+      "properties": 1265,
+      "split_groups": 1265
+    },
+    "test": {
+      "rows": 15110,
+      "properties": 1260,
+      "split_groups": 1260
+    }
+  },
+  "grid_electricity / spatial_block_holdout": {
+    "train": {
+      "rows": 64876,
+      "properties": 5410,
+      "split_groups": 150
+    },
+    "validation": {
+      "rows": 21206,
+      "properties": 1768,
+      "split_groups": 32
+    },
+    "test": {
+      "rows": 13237,
+      "properties": 1105,
+      "split_groups": 32
+    }
+  }
+}

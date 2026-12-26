@@ -1,0 +1,5 @@
+target,scenario,selected_model,selection_validation_macro_mae_mwh,macro_mae_mwh,mae_mwh,rmse_mwh,r2,mean_bias_mwh,macro_mae_bootstrap_lo,macro_mae_bootstrap_hi,train_rows,validation_rows,test_rows,test_properties,bootstrap_group
+gas,property_holdout,Random forest,48.676965,50.731332,50.736452,188.60358,0.24106385,-4.8254792,43.234551,60.804369,58607,12895,12883,1076,bbl
+gas,spatial_block_holdout,XGBoost,54.549222,52.508965,52.473385,116.43074,0.26179734,1.3035887,42.226544,65.060277,54717,18975,10693,894,block
+grid_electricity,property_holdout,LightGBM,19.681571,22.552181,22.547167,85.759674,0.69995586,-3.1729217,18.273127,27.469425,69030,15179,15110,1260,bbl
+grid_electricity,spatial_block_holdout,LightGBM,28.709177,39.442468,39.432532,147.20852,0.27373528,9.4388713,24.639275,56.984794,64876,21206,13237,1105,block

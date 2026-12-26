@@ -1,6 +1,6 @@
 # NYC Local Law 84 — 2023 tabular pilot (alternative data source)
 
-This is the actual NYC Open Data snapshot obtained on 2026-12-25, not a subset of the TOM.D Zenodo archive. It is intentionally stored separately. No thermal images or climate variables have yet been added, and there are no model results.
+This is the actual NYC Open Data snapshot obtained on 2026-12-25, not a subset of the TOM.D Zenodo archive. It is intentionally stored separately. No thermal imagery has been added. Observed reference-station weather is supplied separately in `weather/`; real-data model results are in `../../reports/ll84_pilot/v1/`.
 
 ## Files
 - `NYC_LL84_2023_pilot.zip`: exact 5,093,778-byte archive with two complete selected-column CSVs and provenance notes (SHA-256 `25ef7dc95a5a3b53128430029f650de1f134840c29427c9a5310f4ffd5b8bc21`).
@@ -20,3 +20,5 @@ Official sources: [NYC Local Law 84 monthly](https://data.cityofnewyork.us/d/fvp
 - A property ID may refer to a campus or multiple buildings.
 
 The proposed next phase is an independently documented, geographically and temporally relevant pilot: audit and select property IDs; add actual Landsat thermal imagery/patches and matched weather data. Do not label this snapshot a multimodal training dataset or combine it with TOM.D splits until methodology is established.
+
+The exact ZIP remains unchanged. The executed quality filters, data audit, and model metrics are documented in [the separate LL84 pilot report](../../reports/ll84_pilot/v1/README.md).

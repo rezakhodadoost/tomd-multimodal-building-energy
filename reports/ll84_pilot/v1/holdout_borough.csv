@@ -1,0 +1,21 @@
+target,scenario,borough,properties,macro_mae_mwh
+gas,property_holdout,BRONX,108,54.685176
+gas,property_holdout,BROOKLYN,493,46.629296
+gas,property_holdout,MANHATTAN,244,62.96449
+gas,property_holdout,QUEENS,199,39.226201
+gas,property_holdout,STATEN IS,32,78.853794
+gas,spatial_block_holdout,BRONX,46,55.888078
+gas,spatial_block_holdout,BROOKLYN,297,36.930979
+gas,spatial_block_holdout,MANHATTAN,334,66.479406
+gas,spatial_block_holdout,QUEENS,197,48.024032
+gas,spatial_block_holdout,STATEN IS,20,86.940325
+grid_electricity,property_holdout,BRONX,252,13.114683
+grid_electricity,property_holdout,BROOKLYN,357,11.84171
+grid_electricity,property_holdout,MANHATTAN,411,34.900926
+grid_electricity,property_holdout,QUEENS,211,26.152182
+grid_electricity,property_holdout,STATEN IS,29,35.205737
+grid_electricity,spatial_block_holdout,BRONX,78,26.050863
+grid_electricity,spatial_block_holdout,BROOKLYN,228,22.075487
+grid_electricity,spatial_block_holdout,MANHATTAN,566,41.80406
+grid_electricity,spatial_block_holdout,QUEENS,211,32.779899
+grid_electricity,spatial_block_holdout,STATEN IS,22,270.04964
