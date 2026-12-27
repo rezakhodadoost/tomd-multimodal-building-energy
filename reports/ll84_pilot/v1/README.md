@@ -55,6 +55,7 @@ This explicitly exploratory extension adds observed monthly mean temperature, he
 ## 6. Other results
 
 - [Validation metrics, all 28 target/split/candidate rows](validation_metrics.csv)
+- [Metric-specific rankings: Macro-MAE, MAE, RMSE, R² and bias](../metric_comparison/README.md)
 - [Test results for the four validation winners](independent_test_metrics.csv)
 - [QA and cohort counts](data_audit.json), [split audit](split_audit.json), [model parameters and software](run_metadata.json)
 - [Monthly test error](holdout_monthly.csv), [borough-level test error](holdout_borough.csv), [aggregated spatial block error (at least 10 properties)](holdout_spatial_blocks.csv)
