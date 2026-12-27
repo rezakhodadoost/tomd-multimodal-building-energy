@@ -1,0 +1,21 @@
+{
+  "snapshot_sha256": "25ef7dc95a5a3b53128430029f650de1f134840c29427c9a5310f4ffd5b8bc21",
+  "archived_metric_rows_reproduced": 28,
+  "metric_values_checked": 140,
+  "rtol": 1e-05,
+  "atol": 0.0001,
+  "test_predictions_evaluated": false,
+  "bootstrap_draws": 2000,
+  "seed": 42,
+  "area_sensitivity": "post-audit exploratory rule excluding reported area <1 m\u00b2; fixed assignments; matched validation; refit only when training rows excluded",
+  "bootstrap_scope": "paired fixed-fit validation cluster resampling; post-selection, exploratory, unadjusted intervals",
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "matplotlib": "3.10.8",
+    "xgboost-cpu": "3.5.0"
+  }
+}

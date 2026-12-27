@@ -1,0 +1,11 @@
+# Direct package versions recorded in the archived LL84 baseline (Python 3.12).
+# CPU package was used in the original Linux run. The ordinary XGBoost
+# distribution on other platforms is an alternative, not a byte-identical environment.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+xgboost-cpu==3.5.0; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.5.0; sys_platform != "linux" or platform_machine != "x86_64"
+lightgbm==4.7.0
+catboost==1.2.10
+matplotlib==3.10.8

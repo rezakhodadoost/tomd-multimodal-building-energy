@@ -1,0 +1,5 @@
+target,scenario,minimum_validation_area_m2,training_rows_below_1m2,training_properties_below_1m2,validation_rows_below_1m2,validation_properties_below_1m2
+gas,property_holdout,278.70912,0,0,0,0
+gas,spatial_block_holdout,348.3864,0,0,0,0
+grid_electricity,property_holdout,81.104354,11,1,0,0
+grid_electricity,spatial_block_holdout,0.09290304,0,0,11,1

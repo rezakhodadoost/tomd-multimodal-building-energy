@@ -64,3 +64,6 @@ spatial coverage, weather, the locked independent test and floor-area relationsh
 PNG/SVG figures and derived CSV tables are provided. Run
 `python scripts/plot_ll84_eda.py --output reports/ll84_pilot/eda_reproduced`
 from the repository root to reproduce them without modifying the original results.
+
+## Research readiness and robustness
+[Publication-readiness review](docs/ll84-publication-readiness.md) distinguishes available evidence from missing thermal/HVAC and temporal validation. [Validation robustness and area sensitivity](reports/ll84_pilot/validation_robustness_v2/README.md) reproduces the archived validation results and reports paired uncertainty and an exploratory floor-area quality check without changing the original results. [All-metric rank comparison](reports/ll84_pilot/metric_comparison/README.md) provides five metrics for every candidate.

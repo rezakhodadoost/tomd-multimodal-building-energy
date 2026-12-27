@@ -1,0 +1,29 @@
+target,scenario,model,matched_validation_properties,baseline_all_macro_mae_kwh_m2,baseline_matched_macro_mae_kwh_m2,filtered_fit_macro_mae_kwh_m2,baseline_matched_macro_mae_mwh,filtered_fit_macro_mae_mwh
+gas,property_holdout,Seasonal intensity,1076,8.0798982,8.0798982,8.0798982,64.874629,64.874629
+gas,property_holdout,Median,1076,9.8079423,9.8079423,9.8079423,70.003008,70.003008
+gas,property_holdout,Linear regression,1076,8.4728049,8.4728049,8.4728049,59.881343,59.881343
+gas,property_holdout,Random forest,1076,6.6844489,6.6844489,6.6844489,48.676965,48.676965
+gas,property_holdout,XGBoost,1076,7.3195153,7.3195153,7.3195153,65.094888,65.094888
+gas,property_holdout,LightGBM,1076,7.0812749,7.0812749,7.0812749,58.084802,58.084802
+gas,property_holdout,CatBoost,1076,6.8945338,6.8945338,6.8945338,59.768681,59.768681
+gas,spatial_block_holdout,Seasonal intensity,1582,7.941909,7.941909,7.941909,69.092494,69.092494
+gas,spatial_block_holdout,Median,1582,9.6036458,9.6036458,9.6036458,69.368368,69.368368
+gas,spatial_block_holdout,Linear regression,1582,7.4910927,7.4910927,7.4910927,60.763568,60.763568
+gas,spatial_block_holdout,Random forest,1582,6.8999041,6.8999041,6.8999041,56.452778,56.452778
+gas,spatial_block_holdout,XGBoost,1582,6.627174,6.627174,6.627174,54.549222,54.549222
+gas,spatial_block_holdout,LightGBM,1582,6.8503158,6.8503158,6.8503158,55.347462,55.347462
+gas,spatial_block_holdout,CatBoost,1582,6.9038432,6.9038432,6.9038432,56.173832,56.173832
+grid_electricity,property_holdout,Seasonal intensity,1265,3.3354546,3.3354546,3.3354598,29.58331,29.584361
+grid_electricity,property_holdout,Median,1265,4.4457983,4.4457983,4.4454346,41.990522,41.990619
+grid_electricity,property_holdout,Linear regression,1265,4.2958022,4.2958022,4.3663274,25.791669,25.798534
+grid_electricity,property_holdout,Random forest,1265,2.5921338,2.5921338,2.5704506,22.979264,22.927103
+grid_electricity,property_holdout,XGBoost,1265,2.9190564,2.9190564,2.6171968,19.777445,19.55576
+grid_electricity,property_holdout,LightGBM,1265,2.4723365,2.4723365,2.6361065,19.681571,19.620037
+grid_electricity,property_holdout,CatBoost,1265,2.8028808,2.8028808,2.8009413,21.305571,21.492854
+grid_electricity,spatial_block_holdout,Seasonal intensity,1767,381.09647,3.8699588,3.8699588,41.283255,41.283255
+grid_electricity,spatial_block_holdout,Median,1767,284.37237,5.1052199,5.1052199,59.158204,59.158204
+grid_electricity,spatial_block_holdout,Linear regression,1767,2195.0397,8.0943278,8.0943278,30.351046,30.351046
+grid_electricity,spatial_block_holdout,Random forest,1767,317.02651,3.8673944,3.8673944,29.127189,29.127189
+grid_electricity,spatial_block_holdout,XGBoost,1767,289.37159,3.5998837,3.5998837,34.795409,34.795409
+grid_electricity,spatial_block_holdout,LightGBM,1767,285.54215,3.1995681,3.1995681,28.699179,28.699179
+grid_electricity,spatial_block_holdout,CatBoost,1767,283.18168,3.2720564,3.2720564,32.056983,32.056983

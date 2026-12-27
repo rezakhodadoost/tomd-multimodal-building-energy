@@ -1,0 +1,25 @@
+target,scenario,archived_winner,comparator,delta_macro_mae_mwh,bootstrap_lo,bootstrap_hi,validation_groups,group,draws
+gas,property_holdout,Random forest,Seasonal intensity,16.197664,12.102419,20.4352,1076,bbl,2000
+gas,property_holdout,Random forest,Median,21.326043,16.916598,25.788907,1076,bbl,2000
+gas,property_holdout,Random forest,Linear regression,11.204379,8.5193793,13.996684,1076,bbl,2000
+gas,property_holdout,Random forest,XGBoost,16.417924,3.0485084,37.986884,1076,bbl,2000
+gas,property_holdout,Random forest,LightGBM,9.4078374,0.56449759,25.317763,1076,bbl,2000
+gas,property_holdout,Random forest,CatBoost,11.091717,0.95168009,29.272044,1076,bbl,2000
+gas,spatial_block_holdout,XGBoost,Seasonal intensity,14.543272,6.5308197,22.138664,32,block,2000
+gas,spatial_block_holdout,XGBoost,Median,14.819147,5.9389435,24.475726,32,block,2000
+gas,spatial_block_holdout,XGBoost,Linear regression,6.2143459,2.7189202,9.036462,32,block,2000
+gas,spatial_block_holdout,XGBoost,Random forest,1.9035567,-1.1156132,5.6248172,32,block,2000
+gas,spatial_block_holdout,XGBoost,LightGBM,0.79824025,-2.6034224,3.4713578,32,block,2000
+gas,spatial_block_holdout,XGBoost,CatBoost,1.6246107,-1.978698,5.0193055,32,block,2000
+grid_electricity,property_holdout,LightGBM,Seasonal intensity,9.9017383,7.1047261,12.772371,1265,bbl,2000
+grid_electricity,property_holdout,LightGBM,Median,22.308951,17.798814,26.876844,1265,bbl,2000
+grid_electricity,property_holdout,LightGBM,Linear regression,6.1100976,3.4716103,9.0090455,1265,bbl,2000
+grid_electricity,property_holdout,LightGBM,Random forest,3.2976923,0.44707045,8.2668885,1265,bbl,2000
+grid_electricity,property_holdout,LightGBM,XGBoost,0.095873718,-1.2034807,1.2726192,1265,bbl,2000
+grid_electricity,property_holdout,LightGBM,CatBoost,1.6239999,0.18861026,3.1359185,1265,bbl,2000
+grid_electricity,spatial_block_holdout,LightGBM,Seasonal intensity,12.585774,3.5004612,21.139039,32,block,2000
+grid_electricity,spatial_block_holdout,LightGBM,Median,30.441511,10.097665,50.166824,32,block,2000
+grid_electricity,spatial_block_holdout,LightGBM,Linear regression,1.8278764,-5.34239,6.8324507,32,block,2000
+grid_electricity,spatial_block_holdout,LightGBM,Random forest,0.43063072,-6.4521772,5.8853566,32,block,2000
+grid_electricity,spatial_block_holdout,LightGBM,XGBoost,6.0931005,-0.52286334,11.638345,32,block,2000
+grid_electricity,spatial_block_holdout,LightGBM,CatBoost,3.3556781,0.72897425,5.655769,32,block,2000
