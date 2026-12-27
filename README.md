@@ -56,3 +56,11 @@ weather-augmentation comparison; it is not rooftop thermal imagery.
 All numerical tables, figures, data audit, split definitions and reproducible
 scripts are in the repository. No measured heating/cooling end-use labels or
 validated physical optimization results are claimed.
+
+## Exploratory figures and aggregate data
+[Eight additional reproducible EDA charts](reports/ll84_pilot/eda/README.md)
+document data quality, consumption distributions and intensity, building use,
+spatial coverage, weather, the locked independent test and floor-area relationships.
+PNG/SVG figures and derived CSV tables are provided. Run
+`python scripts/plot_ll84_eda.py --output reports/ll84_pilot/eda_reproduced`
+from the repository root to reproduce them without modifying the original results.
